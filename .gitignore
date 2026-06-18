@@ -1,0 +1,5 @@
+data/*
+!data/.gitkeep
+attendance.db
+__pycache__/
+*.pyc

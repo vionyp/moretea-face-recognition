@@ -1,0 +1,7 @@
+deepface
+scikit-image==0.21.0
+numpy==1.22.0
+pandas==1.3.4
+opencv-python==4.5.4.58
+flask
+dlib
